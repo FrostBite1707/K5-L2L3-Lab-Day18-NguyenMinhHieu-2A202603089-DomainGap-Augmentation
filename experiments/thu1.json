@@ -1,0 +1,12 @@
+{
+  "note": "Thêm 200 ảnh mô phỏng vào 30 ảnh thật để kiểm tra AP50 trên ảnh thật có tăng so với real_only không.",
+  "real": 1,
+  "synth": {
+    "count": 200
+  },
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

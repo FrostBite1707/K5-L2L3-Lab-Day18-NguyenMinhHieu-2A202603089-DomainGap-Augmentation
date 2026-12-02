@@ -1,0 +1,27 @@
+{
+  "note": "Dùng augmentation nâng cao: đổi phong cách FDA cho synthetic, dán thêm xe/người nhỏ và bật mosaic, mixup với 600 iterations.",
+  "real": 1,
+  "synth": {
+    "count": 100,
+    "night": 0,
+    "fog": 0
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "hsv_v": 0.3,
+    "scale": 0.3,
+    "translate": 0.1,
+    "mosaic": 0.8,
+    "mixup": 0.15
+  },
+  "offline": {
+    "copies": 1,
+    "apply_to": "synth",
+    "style": "fda",
+    "paste_car": 2,
+    "paste_person": 2
+  },
+  "iterations": 600,
+  "imgsz": 480,
+  "freeze": 10
+}

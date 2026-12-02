@@ -1,0 +1,19 @@
+{
+  "note": "Giữ tập trộn của thu2 và chỉ bật augmentation đơn giản (fliplr, hsv_v, scale, translate) để tăng đa dạng ảnh train.",
+  "real": 1,
+  "synth": {
+    "count": 100,
+    "night": 0,
+    "fog": 0
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "hsv_v": 0.3,
+    "scale": 0.3,
+    "translate": 0.1
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

@@ -1,0 +1,24 @@
+{
+  "note": "Tăng lặp ảnh thật (real=3), dùng imgsz=640, freeze=6 và 800 iterations cùng FDA và mosaic để cải thiện nhận diện vật nhỏ.",
+  "real": 3,
+  "synth": {
+    "count": 100,
+    "night": 0,
+    "fog": 0
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "hsv_v": 0.3,
+    "scale": 0.4,
+    "translate": 0.1,
+    "mosaic": 0.8
+  },
+  "offline": {
+    "copies": 1,
+    "apply_to": "synth",
+    "style": "fda"
+  },
+  "iterations": 800,
+  "imgsz": 640,
+  "freeze": 6
+}
