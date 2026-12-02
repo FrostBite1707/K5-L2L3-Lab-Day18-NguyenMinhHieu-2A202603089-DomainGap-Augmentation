@@ -1,0 +1,86 @@
+{
+  "name": "thu3",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Giữ tập trộn của thu2 và chỉ bật augmentation đơn giản (fliplr, hsv_v, scale, translate) để tăng đa dạng ảnh train.",
+    "real": 1,
+    "synth": {
+      "count": 100,
+      "night": 0,
+      "fog": 0
+    },
+    "augment": {
+      "fliplr": 0.5,
+      "hsv_v": 0.3,
+      "scale": 0.3,
+      "translate": 0.1
+    },
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 100,
+    "augmented": 0
+  },
+  "device": "cpu",
+  "train_seconds": 321,
+  "labels": "a249e77658c3",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 33,
+        "tp": 15,
+        "fp": 4,
+        "ap50": 63.5,
+        "recall": 45.5,
+        "precision": 78.9
+      },
+      "car": {
+        "support": 109,
+        "tp": 68,
+        "fp": 18,
+        "ap50": 69.0,
+        "recall": 62.4,
+        "precision": 79.1
+      },
+      "all": {
+        "support": 142,
+        "tp": 83,
+        "fp": 22,
+        "ap50": 66.2,
+        "recall": 58.5,
+        "precision": 79.0
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 25,
+        "fp": 1,
+        "ap50": 99.9,
+        "recall": 96.2,
+        "precision": 96.2
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 47,
+        "fp": 1,
+        "ap50": 100.0,
+        "recall": 97.9,
+        "precision": 97.9
+      }
+    }
+  }
+}

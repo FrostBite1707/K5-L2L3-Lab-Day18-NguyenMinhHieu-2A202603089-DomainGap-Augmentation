@@ -1,0 +1,94 @@
+{
+  "name": "thu4",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Dùng augmentation nâng cao: đổi phong cách FDA cho synthetic, dán thêm xe/người nhỏ và bật mosaic, mixup với 600 iterations.",
+    "real": 1,
+    "synth": {
+      "count": 100,
+      "night": 0,
+      "fog": 0
+    },
+    "augment": {
+      "fliplr": 0.5,
+      "hsv_v": 0.3,
+      "scale": 0.3,
+      "translate": 0.1,
+      "mosaic": 0.8,
+      "mixup": 0.15
+    },
+    "offline": {
+      "copies": 1,
+      "apply_to": "synth",
+      "style": "fda",
+      "paste_car": 2,
+      "paste_person": 2
+    },
+    "iterations": 600,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 100,
+    "augmented": 100
+  },
+  "device": "cpu",
+  "train_seconds": 483,
+  "labels": "a249e77658c3",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 33,
+        "tp": 13,
+        "fp": 5,
+        "ap50": 56.0,
+        "recall": 39.4,
+        "precision": 72.2
+      },
+      "car": {
+        "support": 109,
+        "tp": 65,
+        "fp": 16,
+        "ap50": 68.1,
+        "recall": 59.6,
+        "precision": 80.2
+      },
+      "all": {
+        "support": 142,
+        "tp": 78,
+        "fp": 21,
+        "ap50": 62.0,
+        "recall": 54.9,
+        "precision": 78.8
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 26,
+        "fp": 2,
+        "ap50": 99.9,
+        "recall": 100.0,
+        "precision": 92.9
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 1,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 95.7
+      },
+      "all": {
+        "support": 48,
+        "tp": 48,
+        "fp": 3,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 94.1
+      }
+    }
+  }
+}
